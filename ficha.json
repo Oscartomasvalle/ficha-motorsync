@@ -1,0 +1,16 @@
+{
+  "alias": "Equipo Web Puebla",
+  "proyecto": "MotorSync",
+  "descripcion": "Aplicación web y móvil para talleres mecánicos que facilita el trabajo de mecánicos y clientes: los mecánicos registran el vehículo y su servicio desde la app, mientras que los clientes consultan el estatus de su coche sin tener que acudir al taller.",
+  "tecnologias": [
+    "Python",
+    "Django",
+    "Django REST Framework",
+    "SQLite",
+    "Angular",
+    "Ionic",
+    "Capacitor",
+    "TypeScript",
+    "SCSS"
+  ]
+}
